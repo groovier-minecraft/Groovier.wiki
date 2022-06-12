@@ -49,7 +49,7 @@ Player apply(String arg){
 
 to create an argument parsing script successfully, you must:
 
-- create a method name exactly `apply` with accepting exactly one String argument
+- create a method named exactly `apply` with accepting exactly one String argument
 - the return type will be the type you want to parse with
 - Use ArgumentParseException if failed to parse the argument because it will not throw the error to the console.
 
