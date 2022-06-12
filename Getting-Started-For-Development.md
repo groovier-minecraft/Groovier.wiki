@@ -62,6 +62,11 @@ now you should see the redlines is gone.
 ![image](https://user-images.githubusercontent.com/6276840/173224189-e1c5ffe9-29c4-4673-b2c0-23b877f5f347.png)
 
 
+### Disabling keep default groovy scripts
+
+To disable groovier from copying default groovy scripts to your plugin folder, just simply go to ``config.yml`` and change `CopyDefaults` to false.
+
+![image](https://user-images.githubusercontent.com/6276840/173225571-c05e0117-fd11-4b6a-9228-b911a4350c35.png)
 
 
 
