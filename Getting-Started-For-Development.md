@@ -1,4 +1,4 @@
-In order to write the groovy script with auto-completion and dependencies available, I recommend you to use an IDE to do the development.
+In order to write the groovy script with auto-completion and dependencies available, It is recommended to use an IDE to do the development.
 
 All my tutorials will use IntelljIDEA as an IDE environment.
 
