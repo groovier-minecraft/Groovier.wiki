@@ -13,6 +13,7 @@
        * [Adding Service Scripts](https://github.com/groovier-minecraft/Groovier/wiki/Adding-Service-Scripts)
        * [Adding Lifecycle Scripts](https://github.com/groovier-minecraft/Groovier/wiki/Adding-LifeCycle-Scripts)
    * [Using Dependency Injection For Scripts](https://github.com/groovier-minecraft/Groovier/wiki/Using-Dependency-Injection-For-Scripts)
+   * [Using External Dependencies For Scripts](https://github.com/groovier-minecraft/Groovier/wiki/Using-External-Dependencies-For-Scripts)
 
 * **API Development**
    
