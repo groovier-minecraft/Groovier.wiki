@@ -244,3 +244,8 @@ void say(CommandSender sender, @CommandArg('message') String[] message) {
     Bukkit.broadcastMessage("${sender.name} says: ${String.join(' ', message)}")
 }
 ```
+
+showcase
+
+![image](https://user-images.githubusercontent.com/6276840/173229441-72392e45-cf9b-4cdc-9d7e-a02d6c8cca97.png)
+
