@@ -1,0 +1,69 @@
+In order to write the groovy script with auto-completion and dependencies available, I recommend you to use an IDE to do the development.
+
+All my tutorials will use IntelljIDEA as an IDE environment.
+
+
+### Open with Groovier plugin directory
+
+In your IntelljIDEA, click `File` and `Open`
+
+![image](https://user-images.githubusercontent.com/6276840/173223547-1322865f-ee2f-4bdc-96fd-40d7bac3f05c.png)
+
+select the Groovier plugin folder from your server, then click `ok`
+
+![image](https://user-images.githubusercontent.com/6276840/173223571-c799be3d-e13f-4375-8606-27dd285ca382.png)
+
+after created, the project will be loaded
+
+![image](https://user-images.githubusercontent.com/6276840/173223596-75588d5b-ca23-474e-8ede-27a3e92fe6a1.png)
+
+`.idea` and `.iml` will be added to the directory, but we can just ignore them.
+
+clicked into one of the groovy scripts, you will see there are a bunch of redlines.
+
+![image](https://user-images.githubusercontent.com/6276840/173223646-d5b65e49-3e77-4629-9bb2-c2cd6491edee.png)
+
+To configure groovy SDK, click the blue bar and locate your groovy SDK path, then `OK`
+
+![image](https://user-images.githubusercontent.com/6276840/173223672-7d0992da-f618-4b62-ba31-8c10f97625ef.png)
+
+Now you can go to the `grapesConfig.groovy`
+
+![image](https://user-images.githubusercontent.com/6276840/173223974-f1c0bec7-271e-4848-bb12-342e6b0d4063.png)
+
+To avoid the java keyword being redlined, you should configure your java SDK, which goes to `File` -> `Project Structure`
+
+![image](https://user-images.githubusercontent.com/6276840/173223754-d3b0af42-ed1a-4710-94f5-e6cce959298b.png)
+
+select the JDK version and `Apply`
+
+![image](https://user-images.githubusercontent.com/6276840/173223770-568442ce-0956-477e-b952-f2c7b812790e.png)
+
+now the java. redline should be gone
+
+![image](https://user-images.githubusercontent.com/6276840/173224001-862decd2-f8a5-447f-895f-95185733b239.png)
+
+to add dependencies to groovy scripts, point the cursor to whether `@Grab` or `@GrabResolver` annotated from `grapesConfig.groovy`, then click alt + enter.
+
+then you will see the Grab Artifacts keywords, select, and hit Enter.
+
+![image](https://user-images.githubusercontent.com/6276840/173224010-8b4d23ac-416a-4f27-bd2c-1873da090488.png)
+
+grapesConfig.groovy contains all basic dependencies you will need to develop the script, which included spigot-API / bungee-API, and the API of groovier.
+
+after that, you may also Grab other resolvers for other dependencies
+
+![image](https://user-images.githubusercontent.com/6276840/173224151-c23b6ce3-71a7-4419-a4b1-5a6acc24e515.png)
+
+so in ``grapesConfig.groovy`` it has two `@GrabResolver` that you may need to Grab two times.
+
+now you should see the redlines is gone.
+
+![image](https://user-images.githubusercontent.com/6276840/173224189-e1c5ffe9-29c4-4673-b2c0-23b877f5f347.png)
+
+
+
+
+
+
+
