@@ -39,4 +39,4 @@ void scriptUnloaded(){
 
 the method parameter declared does not provided a plugin instance to you, you must inject a plugin instance via using `@Inject` by yourself.
 
-the four annotations represent four lifecycle that you can hook into.
+the four annotations represent four lifecycles that you can hook into.
