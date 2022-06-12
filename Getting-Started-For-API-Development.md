@@ -17,4 +17,10 @@ then add the dependency
 </dependency>
 ```
 
+To get started, you can
+
+- check the javadocs
+
+- check the source code for references
+
 
