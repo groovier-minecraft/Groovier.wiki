@@ -117,7 +117,7 @@ After reload, you can see there are two sub-commands on the help command
 
 ![image](https://user-images.githubusercontent.com/6276840/173226982-6c320ac4-843f-4093-b942-1a1c904d1c70.png)
 
-## The Command Arguments
+### Using Command Arguments
 
 The plugin has inbuilt basic types and some specific types described in the `arguments` folder.
 
@@ -222,7 +222,25 @@ the `org.bukkit.Player` type is provided from the `arguments` folder, which you 
 ![image](https://user-images.githubusercontent.com/6276840/173229162-f59bad39-654d-4f42-9141-40d21b3bf7ba.png)
 
 
+### Gets the original `String[] args`
+
+just simply use `List<String>` or `String[]` type as your Argument Type.
+
+here is an example from `say.groovy`
+
+```groovy
+package commands
+
+import com.ericlam.mc.groovier.command.CommandScript
+import com.ericlam.mc.groovier.command.CommandArg
+import org.bukkit.Bukkit
+import org.bukkit.command.CommandSender
 
 
+// showcase for multi args
 
-
+@CommandScript(description = 'say a message', permission = 'hello.say')
+void say(CommandSender sender, @CommandArg('message') String[] message) {
+    Bukkit.broadcastMessage("${sender.name} says: ${String.join(' ', message)}")
+}
+```
