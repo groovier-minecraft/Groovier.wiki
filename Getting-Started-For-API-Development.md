@@ -21,6 +21,6 @@ To get started, you can
 
 - check the javadocs
 
-- check the source code for references
+- check the source code of `groovier-plugin` for references
 
 
