@@ -1,5 +1,3 @@
-# Add Command Scripts
-
 simply go to the `commands` folder and add a groovy script, in which the name will be your command name.
 
 if you added on the top-level directory, it will be the root command.
@@ -154,7 +152,7 @@ you can see it accepts two arguments, which are <one> and <two> which should be 
 
 so when you execute `/math minus 1 1`, it auto casting your string argument into an integer.
 
-To make an optional argument, here is the example changing the argument <two> to optional [two]:
+To make an optional argument, here is the example of changing the argument <two> to optional [two]:
 
 ```groovy
 package commands.math
@@ -184,7 +182,44 @@ void minus(CommandSender sender, @CommandArg('one') int a, @CommandArg(value = '
 the usage will become /math minus <one> [two], which [two] is optional, and if you don't input the [two] argument, it will using the default value `1`
 
 
+__**In order to use an optional command argument, the argument that is defined as optional must have a default parameter value**__ (as shown above that int b = 1)
 
+here is another example of optional argument from `commands/info`
+
+
+```groovy
+package commands
+
+import com.ericlam.mc.groovier.command.CommandArg
+import com.ericlam.mc.groovier.command.CommandScript
+import org.bukkit.command.CommandSender
+import org.bukkit.entity.Player
+
+
+// showcase for custom argument parsing
+
+
+@CommandScript(description = 'check player info')
+void checkInfo(CommandSender sender, @CommandArg(value = 'player', optional = true) Player player = null){
+
+    if (player == null && sender instanceof Player){
+        player = (Player)sender
+    } else if (player == null){
+        sender.sendMessage("Please specify a player")
+        return
+    }
+
+    sender.sendMessage("Player: ${player.name}")
+    sender.sendMessage("UUID: ${player.uniqueId}")
+    sender.sendMessage("GameMode: ${player.gameMode}")
+}
+```
+
+the optional argument must have its default parameter value. If it doesn't have, assign a null value to the default.
+
+the `org.bukkit.Player` type is provided from the `arguments` folder, which you can see in here:
+
+![image](https://user-images.githubusercontent.com/6276840/173229162-f59bad39-654d-4f42-9141-40d21b3bf7ba.png)
 
 
 
