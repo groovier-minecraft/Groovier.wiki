@@ -148,11 +148,11 @@ void minus(CommandSender sender, @CommandArg('one') int a, @CommandArg('two') in
 }
 ```
 
-you can see it accepts two arguments, which are <one> and <two> which should be an integer for them.
+you can see it accepts two arguments, which are `<one>` and `<two>` which should be an integer for them.
 
 so when you execute `/math minus 1 1`, it auto casting your string argument into an integer.
 
-To make an optional argument, here is the example of changing the argument <two> to optional [two]:
+To make an optional argument, here is the example of changing the argument `<two>` to optional `[two]`:
 
 ```groovy
 package commands.math
@@ -179,7 +179,7 @@ void minus(CommandSender sender, @CommandArg('one') int a, @CommandArg(value = '
 }
 ```
 
-the usage will become /math minus <one> [two], which [two] is optional, and if you don't input the [two] argument, it will using the default value `1`
+the usage will become ``/math minus <one> [two]``, which [two] is optional, and if you don't input the [two] argument, it will using the default value `1`
 
 
 __**In order to use an optional command argument, the argument that is defined as optional must have a default parameter value**__ (as shown above that int b = 1)
