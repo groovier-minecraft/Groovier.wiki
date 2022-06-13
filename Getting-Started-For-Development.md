@@ -45,6 +45,8 @@ now the java. redline should be gone
 
 to add dependencies to groovy scripts, point the cursor to whether `@Grab` or `@GrabResolver` annotated from `grapesConfig.groovy`, then click alt + enter.
 
+**(You may also need to add __apache ivy__ to your libraries in order to Grab Artifacts)**
+
 then you will see the Grab Artifacts keywords, select, and hit Enter.
 
 ![image](https://user-images.githubusercontent.com/6276840/173224010-8b4d23ac-416a-4f27-bd2c-1873da090488.png)
