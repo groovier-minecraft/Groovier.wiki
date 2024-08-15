@@ -1,11 +1,17 @@
 In order to write the groovy script with auto-completion and dependencies available, It is recommended to use an IDE to do the development.
 
-All my tutorials will use IntelljIDEA as an IDE environment.
+All my tutorials will use IntelliJ IDEA as an IDE environment.
 
+### Requirements
+
+- JDK 18 (JDK 21~22 groovy v4 not supported)
+- IntelliJ IDEA (or other similar tool)
+- [Groovy SDK v4.x](https://groovy.apache.org/download.html)
+- [Apache Ivy](https://ant.apache.org/ivy/download.cgi) (may need)
 
 ### Open with Groovier plugin directory
 
-In your IntelljIDEA, click `File` and `Open`
+In your IntelliJ IDEA, click `File` and `Open`
 
 ![image](https://user-images.githubusercontent.com/6276840/173223547-1322865f-ee2f-4bdc-96fd-40d7bac3f05c.png)
 
@@ -43,7 +49,31 @@ now the java. redline should be gone
 
 ![image](https://user-images.githubusercontent.com/6276840/173224001-862decd2-f8a5-447f-895f-95185733b239.png)
 
-to add dependencies to groovy scripts, point the cursor to whether `@Grab` or `@GrabResolver` annotated from `grapesConfig.groovy`, then click alt + enter.
+### Grab Artifacts
+
+In order to grap artifacts from github maven package, go to `~/.groovy` (or specific `.groovy` directory) to create a file called `grapeConfig.xml`
+
+`~/.groovy/grapeConfig.xml`
+```xml
+<ivysettings>
+  <settings defaultResolver="downloadGrapes"/>
+  <!-- add github credentials here -->
+  <credentials host="maven.pkg.github.com" realm="GitHub Package Registry" username="GITHUB_USERNAME" passwd="GITHUB_PAT" />
+  <resolvers>
+    <chain name="downloadGrapes" returnFirst="true">
+      <filesystem name="cachedGrapes">
+        <ivy pattern="${user.home}/.groovy/grapes/[organisation]/[module]/ivy-[revision].xml"/>
+        <artifact pattern="${user.home}/.groovy/grapes/[organisation]/[module]/[type]s/[artifact]-[revision](-[classifier]).[ext]"/>
+      </filesystem>
+      <ibiblio name="localm2" root="${user.home.url}/.m2/repository/" checkmodified="true" changingPattern=".*" changingMatcher="regexp" m2compatible="true"/>
+      <!-- TODO: add 'endorsed groovy extensions' resolver here -->
+      <ibiblio name="ibiblio" m2compatible="true"/>
+    </chain>
+  </resolvers>
+</ivysettings>
+```
+
+after adding config, now point the cursor to whether `@Grab` or `@GrabResolver` annotated from `grapesConfig.groovy`, then click alt + enter.
 
 **(You may also need to add __apache ivy__ to your libraries in order to Grab Artifacts)**
 
