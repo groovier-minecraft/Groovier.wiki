@@ -51,7 +51,7 @@ now the java. redline should be gone
 
 ### Grab Artifacts
 
-In order to grap artifacts from github maven package, go to `~/.groovy` (or specific `.groovy` directory) to create a file called `grapeConfig.xml`, then use the github personal access token **with read packages permission*** to input into credentials
+In order to grap artifacts from github maven package, go to `~/.groovy` (or specific `.groovy` directory) to create a file called `grapeConfig.xml`
 
 `~/.groovy/grapeConfig.xml`
 ```xml
@@ -72,6 +72,9 @@ In order to grap artifacts from github maven package, go to `~/.groovy` (or spec
   </resolvers>
 </ivysettings>
 ```
+
+- GITHUB_USERNAME: use the github username (not display name)
+- GITHUB_PAT: personal access token **with read packages permission***
 
 after adding config, now point the cursor to whether `@Grab` or `@GrabResolver` annotated from `grapesConfig.groovy`, then click alt + enter.
 
