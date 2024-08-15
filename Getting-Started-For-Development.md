@@ -74,7 +74,7 @@ In order to grap artifacts from github maven package, go to `~/.groovy` (or spec
 ```
 
 - GITHUB_USERNAME: use the github username (not display name)
-- GITHUB_PAT: personal access token **with read packages permission***
+- GITHUB_PAT: personal access token **with read packages permission**
 
 after adding config, now point the cursor to whether `@Grab` or `@GrabResolver` annotated from `grapesConfig.groovy`, then click alt + enter.
 
